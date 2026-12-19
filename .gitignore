@@ -1,0 +1,59 @@
+
+# Machine learning datasets
+ml-service/dataset/
+
+# Unused models
+ml-service/models/logistic_regression.pkl
+ml-service/models/naive_bayes.pkl
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+# Machine Learning datasets
+ml-service/dataset/
+
+# Unused trained models
+ml-service/models/logistic_regression.pkl
+ml-service/models/naive_bayes.pkl
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Python virtual environments
+/backend/venv/
+/ml-service/venv/
+/extraFolder
+# Node dependencies
+/frontend/node_modules/
+/backend/node_modules/
+
+# Build files
+/frontend/dist/
+/frontend/dist-ssr/
+
+# Environment variables
+.env
+.env.*
+!/frontend/.env.example
+!/backend/.env.example
+!/ml-service/.env.example
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
